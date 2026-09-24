@@ -1,8 +1,6 @@
-Repository for storing FAIRe workshop materials.
-
 # FAIRe Workshop Materials
 
-This repository contains materials for **FAIRe (FAIR eDNA) workshops**, including workshop slides, demonstration datasets, scripts, and other resources.
+This repository contains materials for **FAIRe (FAIR eDNA) workshops**.
 
 ## OBON Online FAIR eDNA Workshop
 
