@@ -22,6 +22,4 @@ The full video series is available on YouTube:
 
 ### 📁 Workshop Materials
 
-The materials used in the tutorials, including the demonstration dataset, are available in the corresponding workshop folder:
-
-[**2026-07 OBON Workshop Materials**](https://github.com/FAIR-eDNA/Workshop/tree/main/2026-07%20OBON%20workshop)
+The materials used in the tutorials, including the demonstration dataset, are available in the [workshop_demo_data](https://github.com/FAIR-eDNA/Workshop/tree/main/workshop_demo_data) folder. 
