@@ -13,18 +13,8 @@
 2. Run the code below. It creates a folder called `FAIRe_workshop_demo_data` and downloads both files into it.
 
 ```r
-dir.create("FAIRe_workshop_demo_data", showWarnings = FALSE)
-
-base_url <- "https://raw.githubusercontent.com/FAIR-eDNA/Workshop/main/workshop_demo_data/"
-
-# mode = "wb" keeps Excel files from being corrupted on Windows
-download.file(paste0(base_url, "FAIReWorkshop_demodata.xlsx"),
-              destfile = "FAIRe_workshop_demo_data/FAIReWorkshop_demodata.xlsx",
-              mode = "wb")
-
-download.file(paste0(base_url, "gbr2022_with_errors.xlsx"),
-              destfile = "FAIRe_workshop_demo_data/gbr2022_with_errors.xlsx",
-              mode = "wb")
+source("https://raw.githubusercontent.com/FAIR-eDNA/FAIRe-r/main/download_workshop_data.R")
+download_workshop_data()
 ```
 
 **Option 2: In your browser**
