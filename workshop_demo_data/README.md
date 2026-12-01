@@ -13,8 +13,8 @@
 2. Run the code below. It creates a folder called `FAIRe_workshop_demo_data` and downloads both files into it.
 
 ```r
-source("https://raw.githubusercontent.com/FAIR-eDNA/FAIRe-r/main/download_faire_workshop_data.R")
-download_faire_workshop_data()
+source("https://raw.githubusercontent.com/FAIR-eDNA/FAIRe-r/main/download_faire_demo_data.R")
+download_faire_demo_data()
 ```
 
 **Option 2: In your browser**
